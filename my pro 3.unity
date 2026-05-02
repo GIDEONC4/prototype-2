@@ -800,6 +800,8 @@ GameObject:
   - component: {fileID: 587284769}
   - component: {fileID: 587284768}
   - component: {fileID: 587284770}
+  - component: {fileID: 587284772}
+  - component: {fileID: 587284771}
   m_Layer: 0
   m_Name: player
   m_TagString: Untagged
@@ -836,7 +838,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 29bf54ffe873e264ab253ff061ca2c97, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  mouseSensitivity: 100
 --- !u!114 &587284769
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -849,15 +850,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 987565ac7341a1b42be2bead5cbfdcac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  controller: {fileID: 0}
-  speed: 12
-  gravity: -19.62
-  jumpHeight: 3
-  groundCheck: {fileID: 0}
-  groundDistance: 0.4
-  groundMask:
-    serializedVersion: 2
-    m_Bits: 0
 --- !u!143 &587284770
 CharacterController:
   m_ObjectHideFlags: 0
@@ -883,6 +875,41 @@ CharacterController:
   m_SkinWidth: 0.08
   m_MinMoveDistance: 0.001
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &587284771
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 587284766}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5f2fcb339d7b8e4cadd4f423095f923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  controller: {fileID: 0}
+  speed: 5
+  gravity: -20
+  jumpHeight: 3
+  groundCheck: {fileID: 0}
+  groundDistance: 0.4
+  groundMask:
+    serializedVersion: 2
+    m_Bits: 0
+  airControl: 0.5
+--- !u!114 &587284772
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 587284766}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df4e73aaa018d9b469a2bfce76940eab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  mouseSensitivity: 100
 --- !u!1 &671358956
 GameObject:
   m_ObjectHideFlags: 0
